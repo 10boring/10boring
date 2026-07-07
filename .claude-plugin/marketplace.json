@@ -1,0 +1,18 @@
+{
+  "name": "10boring",
+  "version": "0.0.2",
+  "description": "10boring's Claude Code plugins — a catalog marketplace. Add it once, install any plugin from it.",
+  "owner": {
+    "name": "Jörgen Karlsson"
+  },
+  "plugins": [
+    {
+      "name": "double-diamond",
+      "source": {
+        "source": "url",
+        "url": "git@github.com:10boring/double-diamond.git"
+      },
+      "description": "Design thinking's Double Diamond + Lean Startup: discover → define → develop → decide → probe, plus a guide front door. Build the right thing, before you build the thing right."
+    }
+  ]
+}
