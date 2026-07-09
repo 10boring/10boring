@@ -1,7 +1,8 @@
 {
   "name": "10boring",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "10boring's Claude Code plugins — a catalog marketplace. Add it once, install any plugin from it.",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "owner": {
     "name": "Jörgen Karlsson"
   },

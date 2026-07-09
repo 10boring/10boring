@@ -1,3 +1,10 @@
+## [0.0.3](http://gitea:3000/10boring/10boring/compare/v0.0.2...v0.0.3) (2026-07-09)
+
+
+### Bug Fixes
+
+* language and license ([1baec2f](http://gitea:3000/10boring/10boring/commit/1baec2f2c5d24bde647b38b46d385e9e4799c753))
+
 ## [0.0.2](http://gitea:3000/10boring/10boring/compare/v0.0.1...v0.0.2) (2026-07-07)
 
 
