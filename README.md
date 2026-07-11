@@ -1,12 +1,10 @@
 # 10boring
 
-A Claude Code **marketplace**: a catalog of 10boring's plugins. Add it once, then
-install any plugin it lists. The catalog only *references* each plugin; every plugin
-keeps its own repo and release pipeline.
+A Claude Code and Codex **marketplace**: a catalog of 10boring's plugins. Add it once,
+then install any plugin it lists. The catalog only *references* each plugin; every
+plugin keeps its own repo and release pipeline.
 
-> **Currently only tested and supported in Claude Code.**
-
-## Install
+## Install in Claude Code
 
 ```
 /plugin marketplace add 10boring/10boring
@@ -15,10 +13,19 @@ keeps its own repo and release pipeline.
 
 Then restart Claude Code (or `/reload-plugins`).
 
+## Install in Codex
+
+```sh
+codex plugin marketplace add 10boring/10boring
+codex plugin add double-diamond@10boring
+```
+
+Start a fresh Codex session so plugin and skill discovery refreshes.
+
 ## Plugins
 
 - **`double-diamond`**: design thinking's Double Diamond + Lean Startup, as skills
-  discover → define → develop → decide → probe, plus a `guide` front door. Lives in
+  discover → define → develop → decide → probe, plus a `coach` front door. Lives in
   its own repo, [`10boring/double-diamond`](https://github.com/10boring/double-diamond).
 
 ## License

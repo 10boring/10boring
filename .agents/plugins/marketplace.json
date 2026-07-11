@@ -1,0 +1,20 @@
+{
+  "name": "10boring",
+  "owner": {
+    "name": "Jörgen Karlsson"
+  },
+  "plugins": [
+    {
+      "name": "double-diamond",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/10boring/double-diamond.git"
+      },
+      "description": "Design thinking's Double Diamond plus cross-cutting Lean experiments: discover, define, develop, decide, probe, and an optional coach. Build the right thing before you build the thing right.",
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE"
+      }
+    }
+  ]
+}

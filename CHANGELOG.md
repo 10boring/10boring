@@ -1,3 +1,10 @@
+## [0.0.4](http://gitea:3000/10boring/10boring/compare/v0.0.3...v0.0.4) (2026-07-11)
+
+
+### Bug Fixes
+
+* codex support ([afbc7df](http://gitea:3000/10boring/10boring/commit/afbc7df38d72358b3d6326a53d6480496335b1d2))
+
 ## [0.0.3](http://gitea:3000/10boring/10boring/compare/v0.0.2...v0.0.3) (2026-07-09)
 
 
